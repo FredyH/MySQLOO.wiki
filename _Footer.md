@@ -1,1 +1,1 @@
-Go on the main README.md page too see the full documentation !
+Go on the main README.md page to see the full documentation !
